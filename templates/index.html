@@ -1,0 +1,73 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
+
+<!--
+  IMPORTANT :
+  - index.html sert de fallback.
+  - on évite toute logique qui pourrait "répéter" le contenu de la home.
+-->
+
+<!-- wp:group {"tagName":"main","className":"ce-section","layout":{"type":"constrained"}} -->
+<main class="wp-block-group ce-section">
+
+  <!-- wp:group {"className":"ce-container","layout":{"type":"constrained"}} -->
+  <div class="wp-block-group ce-container">
+
+    <!-- wp:query {"queryId":1,"query":{"perPage":10,"postType":"post","order":"desc","orderBy":"date","inherit":true},"align":"wide"} -->
+    <div class="wp-block-query alignwide">
+
+      <!-- wp:group {"className":"ce-card ce-reveal","style":{"spacing":{"padding":{"top":"26px","right":"26px","bottom":"26px","left":"26px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+      <div class="wp-block-group ce-card ce-reveal" style="border-radius:26px;padding-top:26px;padding-right:26px;padding-bottom:26px;padding-left:26px">
+        <!-- wp:heading {"level":1,"style":{"spacing":{"margin":{"top":"0px","bottom":"10px"}}}} -->
+        <h1 class="wp-block-heading" style="margin-top:0;margin-bottom:10px">Actualités</h1>
+        <!-- /wp:heading -->
+        <!-- wp:paragraph {"className":"ce-lead","style":{"spacing":{"margin":{"top":"0px","bottom":"0px"}}}} -->
+        <p class="ce-lead" style="margin-top:0;margin-bottom:0">Derniers articles et ressources.</p>
+        <!-- /wp:paragraph -->
+      </div>
+      <!-- /wp:group -->
+
+      <!-- wp:spacer {"height":"18px"} /-->
+
+      <!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+        <!-- wp:group {"className":"ce-card ce-post-card ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card ce-post-card ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+          <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","style":{"border":{"radius":"18px"}}} /-->
+          <!-- wp:spacer {"height":"12px"} /-->
+          <!-- wp:post-title {"isLink":true,"style":{"typography":{"fontWeight":"800","fontSize":"1.25rem"},"spacing":{"margin":{"top":"8px","bottom":"8px"}}}} /-->
+          <!-- wp:post-excerpt {"excerptLength":16} /-->
+          <!-- wp:post-date {"style":{"color":{"text":"rgba(255,255,255,0.75)"}}} /-->
+        </div>
+        <!-- /wp:group -->
+      <!-- /wp:post-template -->
+
+      <!-- wp:query-no-results -->
+        <!-- wp:group {"className":"ce-card","style":{"spacing":{"padding":{"top":"22px","right":"22px","bottom":"22px","left":"22px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card" style="border-radius:26px;padding-top:22px;padding-right:22px;padding-bottom:22px;padding-left:22px">
+          <!-- wp:heading {"level":3} -->
+          <h3 class="wp-block-heading">Aucun article</h3>
+          <!-- /wp:heading -->
+          <!-- wp:paragraph -->
+          <p>Publie un premier article et il apparaîtra ici.</p>
+          <!-- /wp:paragraph -->
+        </div>
+        <!-- /wp:group -->
+      <!-- /wp:query-no-results -->
+
+      <!-- wp:spacer {"height":"16px"} /-->
+
+      <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center","flexWrap":"wrap"}} -->
+        <!-- wp:query-pagination-previous {"label":"← Précédent"} /-->
+        <!-- wp:query-pagination-numbers /-->
+        <!-- wp:query-pagination-next {"label":"Suivant →"} /-->
+      <!-- /wp:query-pagination -->
+
+    </div>
+    <!-- /wp:query -->
+
+  </div>
+  <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->

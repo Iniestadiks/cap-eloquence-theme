@@ -1,0 +1,110 @@
+/* Editor Styles – Cap Éloquence
+   Objectif: que Gutenberg ressemble au front
+*/
+
+.editor-styles-wrapper{
+  background:
+    radial-gradient(1000px 700px at 10% 10%, rgba(47,107,255,0.20), transparent 55%),
+    radial-gradient(900px 700px at 90% 20%, rgba(214,178,94,0.14), transparent 60%),
+    radial-gradient(900px 700px at 50% 110%, rgba(255,255,255,0.06), transparent 55%),
+    #0b1220;
+  color: rgba(255,255,255,0.92);
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;
+}
+
+.editor-styles-wrapper p{
+  color: rgba(255,255,255,0.70);
+  line-height: 1.65;
+  font-size: 1rem;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4{
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.editor-styles-wrapper a{
+  color: #fff;
+  text-decoration: none;
+}
+.editor-styles-wrapper a:hover{
+  text-decoration: underline;
+}
+
+.editor-styles-wrapper .wp-block-image img{
+  border-radius: 16px;
+}
+
+/* Buttons */
+.editor-styles-wrapper .wp-block-button__link{
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  padding: 12px 18px !important;
+}
+
+/* Cards helpers preview */
+.editor-styles-wrapper .ce-card{
+  border-radius: 26px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0.04));
+  box-shadow: 0 18px 60px rgba(0,0,0,0.45);
+}
+
+/* Details block (FAQ) */
+.editor-styles-wrapper .wp-block-details{
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.05);
+  padding: 14px 16px;
+}
+.editor-styles-wrapper .wp-block-details summary{
+  cursor: pointer;
+  font-weight: 750;
+  color: rgba(255,255,255,0.90);
+}
+/* ==============================
+   Immersive banner (Grande photo)
+   Production polish
+============================== */
+
+/* Evite les bords moches / garantit le full */
+.ce-immersive .wp-block-cover{
+  overflow: hidden;
+}
+
+/* Typo KPI */
+.ce-kpi{
+  margin: 0 0 6px 0 !important;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: rgba(255,255,255,0.96);
+}
+
+/* Bars (mini graphique) */
+.ce-bar-track{
+  border-radius: 999px;
+  padding: 6px;
+}
+
+.ce-bar-fill{
+  border-radius: 999px;
+  height: 18px;
+}
+
+/* Pourcentages */
+.ce-bar-80{ width: 80%; }
+.ce-bar-65{ width: 65%; }
+.ce-bar-50{ width: 50%; }
+
+/* Sur mobile : label au-dessus pour éviter les colonnes serrées */
+@media (max-width: 700px){
+  .ce-bar-row{ flex-wrap: wrap; }
+  .ce-bar-row .wp-block-column{ flex-basis: 100% !important; }
+  .ce-bar-row .wp-block-column p{ margin-bottom: 6px !important; }
+}

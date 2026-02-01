@@ -1,0 +1,106 @@
+<!-- wp:group {"className":"ce-site-header","layout":{"type":"constrained"}} -->
+<div class="wp-block-group ce-site-header">
+
+  <!-- wp:group {"className":"ce-container ce-header-inner","layout":{"type":"flex","justifyContent":"space-between","verticalAlignment":"center","flexWrap":"nowrap"}} -->
+  <div class="wp-block-group ce-container ce-header-inner">
+<!-- Left: Brand -->
+<!-- wp:group {"className":"ce-header-left","layout":{"type":"flex","verticalAlignment":"center","flexWrap":"nowrap"}} -->
+<div class="wp-block-group ce-header-left">
+
+  <!-- wp:site-logo {"width":96,"shouldSyncIcon":false} /-->
+
+ <!-- wp:html -->
+<a class="ce-brand-text" href="/" aria-label="Retour à l'accueil">
+  <div class="ce-brand-name">Cap Éloquence</div>
+  <div class="ce-brand-tagline">Art oratoire • Leadership • Impact</div>
+</a>
+<!-- /wp:html -->
+
+
+</div>
+<!-- /wp:group -->
+
+
+
+    <!-- Center: Desktop nav -->
+    <!-- wp:html -->
+    <div class="ce-header-center">
+      <nav class="ce-nav" aria-label="Navigation principale">
+        <a class="ce-nav-link" href="/">Accueil</a>
+
+        <div class="ce-nav-dd">
+          <button class="ce-nav-link ce-dd-btn" type="button" aria-expanded="false">
+            Club <span class="ce-dd-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="ce-dd-panel" role="menu">
+            <a role="menuitem" href="/mission/">Mission</a>
+            <a role="menuitem" href="/temoignages/">Témoignages</a>
+            <a role="menuitem" href="/faq/">FAQ</a>
+          </div>
+        </div>
+
+        <div class="ce-nav-dd">
+          <button class="ce-nav-link ce-dd-btn" type="button" aria-expanded="false">
+            Activités <span class="ce-dd-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="ce-dd-panel" role="menu">
+            <a role="menuitem" href="/activites/">Activités</a>
+            <a role="menuitem" href="/ateliers/">Ateliers</a>
+            <a role="menuitem" href="/programmes/">Programmes</a>
+          </div>
+        </div>
+
+        <a class="ce-nav-link" href="/blog/">Actualités</a>
+        <a class="ce-nav-link" href="/contact/">Contact</a>
+      </nav>
+    </div>
+    <!-- /wp:html -->
+
+    <!-- Right: CTA + toggle -->
+    <!-- wp:html -->
+    <div class="ce-header-right">
+      <a class="ce-btn ce-btn-primary ce-nav-cta" href="/contact/" style="text-decoration:none;">Rejoindre</a>
+
+      <button class="ce-nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+    <!-- /wp:html -->
+
+  </div>
+  <!-- /wp:group -->
+
+  <!-- Mobile menu -->
+  <!-- wp:html -->
+  <div class="ce-mobile-menu" hidden>
+    <div class="ce-mobile-inner">
+      <a href="/">Accueil</a>
+
+      <div class="ce-m-dd">
+        <button class="ce-m-dd-btn" type="button" aria-expanded="false">Club <span aria-hidden="true">▾</span></button>
+        <div class="ce-m-dd-panel" hidden>
+          <a href="/mission/">Mission</a>
+          <a href="/temoignages/">Témoignages</a>
+          <a href="/faq/">FAQ</a>
+        </div>
+      </div>
+
+      <div class="ce-m-dd">
+        <button class="ce-m-dd-btn" type="button" aria-expanded="false">Activités <span aria-hidden="true">▾</span></button>
+        <div class="ce-m-dd-panel" hidden>
+          <a href="/activites/">Activités</a>
+          <a href="/ateliers/">Ateliers</a>
+          <a href="/programmes/">Programmes</a>
+        </div>
+      </div>
+
+      <a href="/blog/">Actualités</a>
+      <a href="/contact/">Contact</a>
+
+      <a class="ce-btn ce-btn-primary" href="/contact/" style="justify-content:center;text-decoration:none;">Rejoindre</a>
+    </div>
+  </div>
+  <!-- /wp:html -->
+
+</div>
+<!-- /wp:group -->

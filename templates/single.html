@@ -1,0 +1,47 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"ce-section","layout":{"type":"constrained"}} -->
+<main class="wp-block-group ce-section">
+
+	<!-- wp:group {"className":"ce-container","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group ce-container">
+
+		<!-- wp:group {"className":"ce-card ce-post-wrap ce-reveal","style":{"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+		<div class="wp-block-group ce-card ce-post-wrap ce-reveal" style="border-radius:26px;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px">
+
+			<!-- wp:post-terms {"term":"category","className":"ce-post-meta","style":{"spacing":{"margin":{"bottom":"10px"}}}} /-->
+
+			<!-- wp:post-title {"level":1,"className":"ce-title-gradient","style":{"spacing":{"margin":{"top":"0px","bottom":"10px"}}}} /-->
+
+			<!-- wp:group {"className":"ce-post-meta-row","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"},"style":{"spacing":{"margin":{"bottom":"18px"}}}} -->
+			<div class="wp-block-group ce-post-meta-row" style="margin-bottom:18px">
+				<!-- wp:post-date {"className":"ce-post-date"} /-->
+				<!-- wp:post-author-name {"className":"ce-post-author"} /-->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:post-featured-image {"aspectRatio":"16/9","style":{"border":{"radius":"18px"},"spacing":{"margin":{"bottom":"18px"}}}} /-->
+
+			<!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+
+			<!-- wp:separator {"style":{"spacing":{"margin":{"top":"22px","bottom":"18px"}}}} -->
+			<hr class="wp-block-separator has-alpha-channel-opacity"/>
+			<!-- /wp:separator -->
+
+			<!-- wp:group {"className":"ce-post-nav","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
+			<div class="wp-block-group ce-post-nav">
+				<!-- wp:post-navigation-link {"type":"previous","label":"← Article précédent"} /-->
+				<!-- wp:post-navigation-link {"type":"next","label":"Article suivant →"} /-->
+			</div>
+			<!-- /wp:group -->
+
+		</div>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->

@@ -1,0 +1,182 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"ce-section","layout":{"type":"constrained"}} -->
+<main class="wp-block-group ce-section">
+
+  <!-- wp:group {"className":"ce-container","layout":{"type":"constrained"}} -->
+  <div class="wp-block-group ce-container">
+
+    <!-- HERO BLOG -->
+    <!-- wp:group {"align":"wide","className":"ce-card ce-reveal ce-blog-hero","style":{"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+    <div class="wp-block-group alignwide ce-card ce-reveal ce-blog-hero" style="border-radius:26px;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px">
+
+      <!-- wp:heading {"level":1,"className":"ce-title-gradient","style":{"spacing":{"margin":{"top":"0px","bottom":"10px"}}}} -->
+      <h1 class="wp-block-heading ce-title-gradient" style="margin-top:0;margin-bottom:10px">Actualités Cap Éloquence</h1>
+      <!-- /wp:heading -->
+
+      <!-- wp:paragraph {"className":"ce-lead","style":{"spacing":{"margin":{"top":"0px","bottom":"18px"}}}} -->
+      <p class="ce-lead" style="margin-top:0;margin-bottom:18px">Articles, conseils et annonces — pour progresser dans l’art oratoire, séance après séance.</p>
+      <!-- /wp:paragraph -->
+
+      <!-- Search (goes to search.html) -->
+      <!-- wp:search {"label":"Rechercher","showLabel":false,"placeholder":"Rechercher un article…","width":100,"widthUnit":"%","buttonText":"Rechercher","buttonUseIcon":false,"className":"ce-search ce-card"} /-->
+
+      <!-- wp:spacer {"height":"10px"} /-->
+
+      <!-- Categories quick access (pills) -->
+      <!-- wp:group {"className":"ce-blog-cats ce-reveal","layout":{"type":"constrained"}} -->
+      <div class="wp-block-group ce-blog-cats ce-reveal">
+        <!-- wp:categories {"showPostCounts":true,"showHierarchy":false,"className":"ce-cats"} /-->
+      </div>
+      <!-- /wp:group -->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:spacer {"height":"18px"} /-->
+
+    <!-- MAGAZINE LAYOUT: Posts + Sidebar -->
+    <!-- wp:columns {"align":"wide","className":"ce-blog-layout ce-reveal","style":{"spacing":{"blockGap":{"top":"22px","left":"22px"}}}} -->
+    <div class="wp-block-columns alignwide ce-blog-layout ce-reveal">
+
+      <!-- =========================
+           LEFT: POSTS GRID
+      ========================== -->
+      <!-- wp:column {"width":"70%"} -->
+      <div class="wp-block-column" style="flex-basis:70%">
+
+        <!-- wp:query {"queryId":50,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","sticky":"exclude","inherit":true},"align":"wide","className":"ce-reveal"} -->
+        <div class="wp-block-query alignwide ce-reveal">
+
+          <!-- wp:post-template {"layout":{"type":"grid","columnCount":2}} -->
+
+            <!-- wp:group {"className":"ce-card ce-post-card ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+            <div class="wp-block-group ce-card ce-post-card ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+
+              <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9","style":{"border":{"radius":"18px"}}} /-->
+
+              <!-- wp:spacer {"height":"12px"} /-->
+
+              <!-- wp:post-terms {"term":"category","className":"ce-post-meta"} /-->
+
+              <!-- wp:post-title {"isLink":true,"style":{"typography":{"fontWeight":"900","fontSize":"1.2rem"},"spacing":{"margin":{"top":"10px","bottom":"8px"}}}} /-->
+
+              <!-- wp:post-excerpt {"moreText":"Lire","excerptLength":18} /-->
+
+              <!-- wp:group {"layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"},"style":{"spacing":{"margin":{"top":"12px"}}}} -->
+              <div class="wp-block-group" style="margin-top:12px">
+                <!-- wp:post-date {"className":"ce-post-date"} /-->
+                <!-- wp:post-author-name {"className":"ce-post-author"} /-->
+              </div>
+              <!-- /wp:group -->
+
+            </div>
+            <!-- /wp:group -->
+
+          <!-- /wp:post-template -->
+
+          <!-- wp:spacer {"height":"18px"} /-->
+
+          <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center","flexWrap":"wrap"}} -->
+          <!-- wp:query-pagination-previous {"label":"← Précédent"} /-->
+          <!-- wp:query-pagination-numbers /-->
+          <!-- wp:query-pagination-next {"label":"Suivant →"} /-->
+          <!-- /wp:query-pagination -->
+
+          <!-- wp:query-no-results -->
+            <!-- wp:group {"className":"ce-card","style":{"spacing":{"padding":{"top":"22px","right":"22px","bottom":"22px","left":"22px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+            <div class="wp-block-group ce-card" style="border-radius:26px;padding-top:22px;padding-right:22px;padding-bottom:22px;padding-left:22px">
+              <!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0px","bottom":"10px"}}}} -->
+              <h3 class="wp-block-heading" style="margin-top:0;margin-bottom:10px">Aucun article pour le moment</h3>
+              <!-- /wp:heading -->
+              <!-- wp:paragraph {"style":{"spacing":{"margin":{"bottom":"0px"}}}} -->
+              <p style="margin-bottom:0">Dès que tu publies, tes articles apparaissent ici automatiquement.</p>
+              <!-- /wp:paragraph -->
+            </div>
+            <!-- /wp:group -->
+          <!-- /wp:query-no-results -->
+
+        </div>
+        <!-- /wp:query -->
+
+      </div>
+      <!-- /wp:column -->
+
+      <!-- =========================
+           RIGHT: SIDEBAR (WIDGETS)
+      ========================== -->
+      <!-- wp:column {"width":"30%"} -->
+      <div class="wp-block-column" style="flex-basis:30%">
+
+        <!-- Widget: Search -->
+        <!-- wp:group {"className":"ce-card ce-widget ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card ce-widget ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+          <!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0px","bottom":"12px"}}}} -->
+          <h3 class="wp-block-heading" style="margin-top:0;margin-bottom:12px">Rechercher</h3>
+          <!-- /wp:heading -->
+          <!-- wp:search {"label":"Rechercher","showLabel":false,"placeholder":"Tape un mot-clé…","width":100,"widthUnit":"%","buttonText":"OK","buttonUseIcon":false,"className":"ce-search"} /-->
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:spacer {"height":"16px"} /-->
+
+        <!-- Widget: Categories -->
+        <!-- wp:group {"className":"ce-card ce-widget ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card ce-widget ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+          <!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0px","bottom":"12px"}}}} -->
+          <h3 class="wp-block-heading" style="margin-top:0;margin-bottom:12px">Catégories</h3>
+          <!-- /wp:heading -->
+          <!-- wp:categories {"showPostCounts":true,"showHierarchy":false,"className":"ce-cats"} /-->
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:spacer {"height":"16px"} /-->
+
+        <!-- Widget: Derniers articles (style "Populaires" sans plugin) -->
+        <!-- wp:group {"className":"ce-card ce-widget ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card ce-widget ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+          <!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0px","bottom":"12px"}}}} -->
+          <h3 class="wp-block-heading" style="margin-top:0;margin-bottom:12px">À lire aussi</h3>
+          <!-- /wp:heading -->
+
+          <!-- wp:latest-posts {"postsToShow":5,"displayPostDate":true,"className":"ce-latest"} /-->
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:spacer {"height":"16px"} /-->
+
+        <!-- Widget: Archives -->
+        <!-- wp:group {"className":"ce-card ce-widget ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card ce-widget ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+          <!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0px","bottom":"12px"}}}} -->
+          <h3 class="wp-block-heading" style="margin-top:0;margin-bottom:12px">Archives</h3>
+          <!-- /wp:heading -->
+          <!-- wp:archives {"type":"monthly","showPostCounts":true,"className":"ce-archives"} /-->
+        </div>
+        <!-- /wp:group -->
+
+        <!-- wp:spacer {"height":"16px"} /-->
+
+        <!-- Widget: Tags (optionnel mais pro) -->
+        <!-- wp:group {"className":"ce-card ce-widget ce-reveal","style":{"spacing":{"padding":{"top":"18px","right":"18px","bottom":"18px","left":"18px"}},"border":{"radius":"26px"}},"layout":{"type":"constrained"}} -->
+        <div class="wp-block-group ce-card ce-widget ce-reveal" style="border-radius:26px;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px">
+          <!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0px","bottom":"12px"}}}} -->
+          <h3 class="wp-block-heading" style="margin-top:0;margin-bottom:12px">Tags</h3>
+          <!-- /wp:heading -->
+          <!-- wp:tag-cloud {"taxonomy":"post_tag","className":"ce-tags"} /-->
+        </div>
+        <!-- /wp:group -->
+
+      </div>
+      <!-- /wp:column -->
+
+    </div>
+    <!-- /wp:columns -->
+
+  </div>
+  <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->
